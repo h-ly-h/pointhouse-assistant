@@ -1,0 +1,14 @@
+# ── 隐私 / 运行时数据：开源前必须忽略（不要提交到 GitHub）──
+edge-profile/            # 受控 Edge 配置档：含登录 cookie、localStorage（别人的登录态）
+logs/                    # 运行日志：含姓名、学号、账号片段
+*.log
+scripts/token_new.txt    # 登录 token（30 天有效）
+scripts/keeper.pid       # 保活进程 pid
+scripts/shot_now.png     # 页面截图
+
+# ── 依赖 / 系统产物 ──
+node_modules/
+*.lnk
+Thumbs.db
+desktop.ini
+
